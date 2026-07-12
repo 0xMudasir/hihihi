@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(tee /tmp/vite-dev.log)",
+      "Bash(curl -s -o /dev/null -w \"root: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/src/main.tsx -o /dev/null -w \"main.tsx: %{http_code}\\\\n\")",
+      "Bash(curl -s -o /dev/null -w \"still-up: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"managed dev server: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"dev server: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(mkdir -p public/images)",
+      "Bash(cp \"assest/image1 \\(1\\).jpeg\" public/images/her-1.jpg)",
+      "Bash(cp \"assest/image2.jpeg\" public/images/her-2.jpg)",
+      "Bash(cp \"assest/image3.jpeg\" public/images/her-3.jpg)",
+      "Bash(cp \"assest/image4.jpeg\" public/images/her-4.jpg)",
+      "Bash(curl -s -o /dev/null -w \"/kit: %{http_code}\\\\n\" http://localhost:5173/kit)",
+      "Bash(curl -s -o /dev/null -w \"her-1.jpg: %{http_code}\\\\n\" http://localhost:5173/images/her-1.jpg)",
+      "Bash(curl -s -o /dev/null -w \"sky: %{http_code}\\\\n\" http://localhost:5173/sky)",
+      "Bash(node \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad/verify-sky.mjs\")",
+      "Bash(cp \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad/verify-sky.mjs\" \"c:/Users/Ya Bala/Desktop/Birthday/verify-sky.mjs\")",
+      "Bash(node verify-sky.mjs)",
+      "Bash(node verify-sky2.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad\")",
+      "Bash(cp verify-sky2.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad/verify-sky2.mjs\")",
+      "Bash(rm -f verify-sky.mjs verify-sky2.mjs)",
+      "Bash(node verify-p5.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad\")",
+      "Bash(node debug-flame.mjs)",
+      "Bash(cp verify-p5.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad/verify-p5.mjs\")",
+      "Bash(rm -f verify-p5.mjs debug-flame.mjs)",
+      "Bash(node verify-cake.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad\")",
+      "Bash(cp verify-cake.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad/verify-cake.mjs\")",
+      "Bash(rm -f verify-cake.mjs)",
+      "Bash(curl -s -o /dev/null -w \"dev server: %{http_code}\\\\n\" http://localhost:5173/cake)",
+      "Bash(node scripts-compress.mjs)",
+      "Bash(grep -E \"latin-\\(300-normal|400-italic|600-normal\\)\\\\.woff2$\")",
+      "Bash(grep -E \"latin-\\(400|700\\)-normal\\\\.woff2$\")",
+      "Bash(node scripts-og.mjs)",
+      "Bash(node -e \"const sharp=require\\('sharp'\\);sharp\\('public/favicon.svg',{density:300}\\).resize\\(180,180\\).png\\(\\).toFile\\('public/apple-touch-icon.png'\\).then\\(\\(\\)=>console.log\\('wrote apple-touch-icon.png'\\)\\).catch\\(e=>{console.error\\(e\\);process.exit\\(1\\)}\\)\")",
+      "Bash(curl -s -o /dev/null -w \"dev: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(node verify-responsive.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad\")",
+      "Bash(curl -s -o /dev/null -w \"dev server \\(5173\\): %{http_code}\\\\n\" http://localhost:5173/)"
+    ]
+  }
+}

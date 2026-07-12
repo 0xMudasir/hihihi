@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: theme('colors.midnight');
+  color: theme('colors.parchment');
+  font-family: theme('fontFamily.body');
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* She uses this one-handed, at midnight. No accidental highlight-drag. */
+  overscroll-behavior-y: none;
+}
+
+/* The knife is the cursor on the cake page; elsewhere keep it honest. */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Never let a page scroll sideways — she's on a phone. (clip, not hidden, so
+   position: sticky on the letter still works.) */
+body {
+  overflow-x: clip;
+}
+
+/* Visible keyboard focus everywhere, low-specificity so components can refine. */
+:where(a, button, [tabindex], [role='button']):focus-visible {
+  outline: 2px solid theme('colors.blush');
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Slow horizontal cloud drift (page 4). Desynced per-blob via animation-delay. */
+@keyframes cloudDrift {
+  0% {
+    transform: translateX(-4%);
+  }
+  100% {
+    transform: translateX(4%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud-blob {
+    animation: none !important;
+  }
+}
