@@ -332,7 +332,7 @@ export default function Cake() {
                     <br />
                     but I never looked up until you.
                   </p>
-                  <p className="mt-6 font-hand text-lg text-rosewood">&mdash; Mudasir</p>
+                  <p className="mt-6 font-hand text-lg text-rosewood">&mdash; 🤍</p>
                 </PaperCard>
               </motion.div>
             </div>

@@ -75,7 +75,7 @@ export default function Letter() {
                 with everything i&rsquo;m bad at saying,
               </p>
               <p className="mt-1 font-hand text-2xl leading-tight text-rosewood">
-                &mdash; Mudasir
+                &mdash; 🤍
               </p>
             </motion.div>
           </div>

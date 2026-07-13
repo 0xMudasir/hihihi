@@ -37,7 +37,8 @@
       "Bash(node -e \"const sharp=require\\('sharp'\\);sharp\\('public/favicon.svg',{density:300}\\).resize\\(180,180\\).png\\(\\).toFile\\('public/apple-touch-icon.png'\\).then\\(\\(\\)=>console.log\\('wrote apple-touch-icon.png'\\)\\).catch\\(e=>{console.error\\(e\\);process.exit\\(1\\)}\\)\")",
       "Bash(curl -s -o /dev/null -w \"dev: %{http_code}\\\\n\" http://localhost:5173/)",
       "Bash(node verify-responsive.mjs \"C:/Users/YABALA~1/AppData/Local/Temp/claude/c--Users-Ya-Bala-Desktop-Birthday/f0e990bb-8c69-493b-a878-21c977e08e2c/scratchpad\")",
-      "Bash(curl -s -o /dev/null -w \"dev server \\(5173\\): %{http_code}\\\\n\" http://localhost:5173/)"
+      "Bash(curl -s -o /dev/null -w \"dev server \\(5173\\): %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(git push *)"
     ]
   }
 }
